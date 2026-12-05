@@ -1,0 +1,6 @@
+# 编译产物
+errsep
+errsep.exe
+
+# 工具运行产生的备份文件
+*.bak
